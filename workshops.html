@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action mailto:">
+<title>Workshops | Aegarion</title>
+<meta name="description" content="Live workshops from Aegarion in Toronto: phishing training, AI prompting and Roblox game making for businesses, clubs and student groups.">
+<meta name="theme-color" content="#0A0B0D">
+<link rel="canonical" href="https://aegarion.com/workshops.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Workshops | Aegarion">
+<meta property="og:description" content="Live workshops from Aegarion in Toronto: phishing training, AI prompting and Roblox game making for businesses, clubs and student groups.">
+<meta property="og:url" content="https://aegarion.com/workshops.html">
+<meta property="og:image" content="https://aegarion.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/emblem-chrome.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a href="index.html"><img src="assets/lockup-horizontal-dark.svg" alt="Aegarion home" width="192" height="44"></a>
+  <nav aria-label="Main">
+    <a href="index.html#websites">Websites</a>
+    <a href="workshops.html" aria-current=page>Workshops</a>
+    <a href="index.html#about">About</a>
+    <a class="btn" href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+  <h1>Workshops on phishing, AI and game making</h1>
+  <p class="lead">Taught live by the students who run Aegarion, for businesses, clubs and student groups. Tell us about your group and we'll agree on the date, length and price in writing.</p>
+</div></section>
+<div class="pics"><a class="a1" href="#phishing"><img src="assets/phish.svg" alt="Phishing training"></a><a class="a2" href="#ai"><img src="assets/prompt.svg" alt="AI and prompting"></a><a class="a3" href="#roblox"><img src="assets/blocks.svg" alt="Game making in Roblox"></a></div>
+
+<section class="band paper" id="phishing"><div class="wrap duo">
+  <div><h2>Phishing training</h2><p class="lead">A 45 to 60 minute live session for people who aren't technical. This email has four warning signs. Can you find them?</p>
+    <ul class="ticks"><li>Realistic examples of scam emails, texts and login pages</li><li>AI-written scams and faked voices and videos</li><li>A short quiz to check what stuck</li><li>A one-page handout on how to report a suspicious message</li></ul></div>
+  <div class="mail" id="mail">
+    <div class="hd"><p class="subj">Your parcel is on hold</p><p>From: NorthPost Delivery <button type="button" class="flag" data-t="The address doesn't match" data-d="A real courier writes from its own domain. This one is a lookalike with extra words added.">&lt;support@northpost-redelivery-help.example&gt;</button></p></div>
+    <div class="bd">
+      <p><button type="button" class="flag" data-t="A vague greeting" data-d="A company that has your parcel usually has your name too. &quot;Dear Customer&quot; suggests a mass mailing.">Dear Customer,</button></p>
+      <p>We could not deliver your parcel because of an unpaid fee of $1.99.</p>
+      <p><button type="button" class="flag" data-t="Pressure to hurry" data-d="A deadline is there to stop you thinking. Slow down and check with the company another way.">Pay within 2 hours or your parcel will be destroyed.</button></p>
+      <p><button type="button" class="flag lnk" data-t="A link asking for payment" data-d="Never pay through a link in an unexpected message. Open the company's site yourself and look up the parcel there.">Pay now and release my parcel</button></p>
+      <p>NorthPost Delivery Team</p>
+    </div>
+    <div class="tell" aria-live="polite"><b id="tt">0 of 4 found</b><p id="td">Select the parts of the email that look wrong.</p><button type="button" id="all">Show me all four</button></div>
+  </div>
+</div></section>
+
+<section class="band" id="ai"><div class="wrap duo">
+  <div class="prompt"><div class="bad"><p>A weak prompt</p><p class="lead">&ldquo;Write me a post about our tutoring.&rdquo;</p></div>
+    <p>The same request, done properly</p>
+    <dl><div><dt>Task</dt><dd>Write a 60-word Instagram post.</dd></div><div><dt>Audience</dt><dd>It's for parents of high school students near our tutoring centre.</dd></div><div><dt>Facts to use</dt><dd>Math and science, small groups, evenings and Saturdays.</dd></div><div><dt>Style and limits</dt><dd>Friendly, no hype, no made-up results. End with how to book.</dd></div></dl></div>
+  <div class="first"><h2>AI and prompting</h2><p class="lead">Get useful work out of tools like ChatGPT and Claude, and use them safely.</p>
+    <ul class="ticks"><li>The parts of a good prompt, practised on your own tasks</li><li>How to check an answer before you rely on it</li><li>What customer and company data should never be pasted in</li><li>How scammers use AI, including deepfakes</li></ul></div>
+</div></section>
+
+<section class="band paper" id="roblox"><div class="wrap duo">
+  <div><h2>Game making in Roblox</h2><p class="lead">Beginners build their own obstacle course in Roblox Studio, then write the code that makes it work.</p>
+    <ul class="ticks"><li>Building a level: parts, terrain, colour and lighting</li><li>First scripts in Luau, Roblox's coding language</li><li>Coins, checkpoints and traps</li><li>Testing the game and sharing it with friends</li></ul>
+    <p class="small">Aegarion is independent and isn't affiliated with or endorsed by Roblox Corporation.</p></div>
+  <div class="game"><img src="assets/blocks.svg" alt="A blocky character at the start of a floating obstacle course with coins and a finish flag">
+<pre tabindex="0" aria-label="Script that makes a coin disappear when a player touches it"><b>local</b> Players = game:GetService("Players")
+<b>local</b> coin = script.Parent
+
+coin.Touched:Connect(<b>function</b>(hit)
+  <b>if</b> Players:GetPlayerFromCharacter(hit.Parent) <b>then</b>
+    coin:Destroy() -- collected!
+  <b>end</b>
+<b>end</b>)</pre></div>
+</div></section>
+
+<section class="band contact"><div class="wrap"><h2>Book a workshop for your group</h2><div><p>Tell us which one, who it's for and roughly how many people.</p><p><a class="btn" href="index.html#contact">Contact us</a></p></div></div></section>
+</main>
+<footer><div class="wrap">
+  <img src="assets/lockup-horizontal-dark.svg" alt="" width="192" height="44">
+  <nav aria-label="Footer"><a href="index.html#websites">Websites</a><a href="workshops.html">Workshops</a><a href="index.html#verify">Did we contact you?</a><a href="mailto:aegarionhq@gmail.com">aegarionhq@gmail.com</a></nav>
+  <p class="small">&copy; <span id="year">2026</span> Aegarion, Toronto</p>
+</div></footer>
+<script src="main.js"></script>
+</body>
+</html>
